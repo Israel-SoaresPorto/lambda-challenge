@@ -1,0 +1,5 @@
+Olá! Este é um arquivo de teste para uma função na AWS.
+
+O objetivo principal deste documento é validar se a leitura do bucket S3 e a integração com o serviço de notificações SNS estão funcionando perfeitamente.
+
+Se você receber um e-mail com a contagem exata, parabéns, o seu código rodou com sucesso na nuvem.
